@@ -1,0 +1,32 @@
+{
+  "best_val_tpr@5%fpr": -1.0,
+  "train_seconds": 1,
+  "steps": 0,
+  "inference": {
+    "test": {
+      "n": 18517,
+      "seconds": 165.1,
+      "texts_per_s": 112.2
+    },
+    "gen2026_test": {
+      "n": 1762,
+      "seconds": 16.9,
+      "texts_per_s": 104.2
+    },
+    "gen2026_test_attacked": {
+      "n": 14096,
+      "seconds": 132.8,
+      "texts_per_s": 106.1
+    },
+    "gen2026": {
+      "n": 3466,
+      "seconds": 33.1,
+      "texts_per_s": 104.7
+    },
+    "gen2026_attacked": {
+      "n": 27728,
+      "seconds": 262.6,
+      "texts_per_s": 105.6
+    }
+  }
+}

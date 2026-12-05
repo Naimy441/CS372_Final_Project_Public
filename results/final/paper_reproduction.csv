@@ -1,0 +1,25 @@
+detector,generator,paper,ours,diff
+R-B GPT2,gpt2,84.0,88.1,4.1
+R-B GPT2,gpt3,74.7,68.9,-5.8
+R-B GPT2,chatgpt,65.4,68.2,2.8
+R-B GPT2,gpt4,42.4,33.3,-9.1
+R-B GPT2,cohere,42.9,38.3,-4.6
+R-B GPT2,cohere-chat,61.1,66.0,4.9
+R-B GPT2,mistral,45.7,49.8,4.1
+R-B GPT2,mistral-chat,65.9,63.7,-2.2
+R-B GPT2,mpt,49.2,40.1,-9.1
+R-B GPT2,mpt-chat,45.9,45.6,-0.3
+R-B GPT2,llama-chat,68.7,75.6,6.9
+R-B GPT2,total,59.1,58.0,-1.1
+R-B CGPT,gpt2,36.7,26.4,-10.3
+R-B CGPT,gpt3,54.2,36.5,-17.7
+R-B CGPT,chatgpt,66.1,51.1,-15.0
+R-B CGPT,gpt4,30.0,11.9,-18.1
+R-B CGPT,cohere,31.3,17.3,-14.0
+R-B CGPT,cohere-chat,49.6,40.4,-9.2
+R-B CGPT,mistral,17.7,12.1,-5.6
+R-B CGPT,mistral-chat,69.9,55.3,-14.6
+R-B CGPT,mpt,17.8,16.3,-1.5
+R-B CGPT,mpt-chat,53.3,37.9,-15.4
+R-B CGPT,llama-chat,70.1,59.3,-10.8
+R-B CGPT,total,44.8,33.1,-11.7

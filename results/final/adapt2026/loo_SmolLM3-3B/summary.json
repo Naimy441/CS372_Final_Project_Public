@@ -1,0 +1,22 @@
+{
+  "best_val_tpr@5%fpr": -1.0,
+  "train_seconds": 508,
+  "steps": 750,
+  "inference": {
+    "test": {
+      "n": 18517,
+      "seconds": 188.0,
+      "texts_per_s": 98.5
+    },
+    "gen2026_test": {
+      "n": 1762,
+      "seconds": 18.2,
+      "texts_per_s": 96.6
+    },
+    "gen2026_test_attacked": {
+      "n": 14096,
+      "seconds": 140.7,
+      "texts_per_s": 100.2
+    }
+  }
+}

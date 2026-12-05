@@ -1,0 +1,62 @@
+{
+  "onnxruntime_web": {
+    "bundled": "1.22.0-dev.20250409-89f8206ba4",
+    "latest": "1.31.1"
+  },
+  "results": [
+    {
+      "file": "model_int8.onnx",
+      "size_mb": 280,
+      "ort_web": "bundled",
+      "ok": false,
+      "message": "LOAD FAILED: 572370752"
+    },
+    {
+      "file": "model_int8.onnx",
+      "size_mb": 280,
+      "ort_web": "latest",
+      "ok": true,
+      "message": "ok 5",
+      "max_abs_logit_diff_vs_python": 1.239776611328125e-05
+    },
+    {
+      "file": "model_q4.onnx",
+      "size_mb": 225,
+      "ort_web": "bundled",
+      "ok": true,
+      "message": "ok 5",
+      "max_abs_logit_diff_vs_python": 2.6702880859375e-05
+    },
+    {
+      "file": "model_q4.onnx",
+      "size_mb": 225,
+      "ort_web": "latest",
+      "ok": true,
+      "message": "ok 5",
+      "max_abs_logit_diff_vs_python": 1.5735626220703125e-05
+    },
+    {
+      "file": "model_quantized.onnx",
+      "size_mb": 151,
+      "ort_web": "bundled",
+      "ok": true,
+      "message": "ok 5",
+      "max_abs_logit_diff_vs_python": 11.77477753162384
+    },
+    {
+      "file": "model_quantized.onnx",
+      "size_mb": 151,
+      "ort_web": "latest",
+      "ok": true,
+      "message": "ok 5",
+      "max_abs_logit_diff_vs_python": 10.589099049568176
+    }
+  ],
+  "page": {
+    "ok": true,
+    "message": "page scored 40",
+    "n": 40,
+    "max_abs_prob_diff": 2.919918368149421e-06,
+    "decision_agreement": 1.0
+  }
+}

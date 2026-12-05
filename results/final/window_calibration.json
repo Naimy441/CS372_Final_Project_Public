@@ -1,0 +1,53 @@
+{
+  "model": "merged fp32 (GPU, fp16 inference)",
+  "n_texts": 600,
+  "whole_text": {
+    "auroc": 0.9703875000000001,
+    "threshold": 0.2664646506309509,
+    "tpr_val_ai": 0.96,
+    "tpr_2026_ai": 0.76,
+    "median_human_score": 0.0040905349887907505
+  },
+  "methods": {
+    "n1": {
+      "n_windows": 1791,
+      "median_words": 45.0,
+      "auroc": 0.8308009094298683,
+      "median_human_score": 0.8742236793041229,
+      "human_flagged_at_whole_text_threshold": 0.8060200668896321,
+      "threshold_5pct_fpr": 0.999555766582489,
+      "tpr_val_ai": 0.5932773109243697,
+      "tpr_2026_ai": 0.4397993311036789
+    },
+    "n2": {
+      "n_windows": 1791,
+      "median_words": 71.0,
+      "auroc": 0.884489230657094,
+      "median_human_score": 0.6323148906230927,
+      "human_flagged_at_whole_text_threshold": 0.6387959866220736,
+      "threshold_5pct_fpr": 0.9990130662918091,
+      "tpr_val_ai": 0.7529411764705882,
+      "tpr_2026_ai": 0.4866220735785953
+    },
+    "w100": {
+      "n_windows": 1791,
+      "median_words": 110.0,
+      "auroc": 0.9540988822759295,
+      "median_human_score": 0.03359528072178364,
+      "human_flagged_at_whole_text_threshold": 0.22742474916387959,
+      "threshold_5pct_fpr": 0.929440438747406,
+      "tpr_val_ai": 0.9126050420168067,
+      "tpr_2026_ai": 0.7023411371237458
+    },
+    "w60": {
+      "n_windows": 1791,
+      "median_words": 71.0,
+      "auroc": 0.9191871760296265,
+      "median_human_score": 0.42135852575302124,
+      "human_flagged_at_whole_text_threshold": 0.5836120401337793,
+      "threshold_5pct_fpr": 0.9980732202529907,
+      "tpr_val_ai": 0.8201680672268907,
+      "tpr_2026_ai": 0.6204013377926422
+    }
+  }
+}

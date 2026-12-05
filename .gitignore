@@ -1,0 +1,38 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+.venv/
+data/raw/
+data/processed/*
+!data/processed/upload/
+data/processed/upload/*
+# held-out evaluation files are committed so the evaluation reruns without Kaggle
+!data/processed/upload/raid_test.parquet
+!data/processed/upload/gen2026.parquet
+!data/processed/upload/gen2026_attacked.parquet
+models/checkpoints/
+*.pt
+*.ckpt
+*.safetensors
+wandb/
+logs/
+build/
+# large intermediate outputs (the combined table results/final/all_scores.parquet is kept)
+results/**/*.zip
+results/kaggle/
+results/sweeps/**/*.parquet
+results/published/
+results/published_pilot/*.parquet
+results/pilot_all_joined.parquet
+results/zeroshot_pilot/
+
+# the packaged demo detector (LoRA adapter, a few MB) is committed
+!models/detector/model/*.safetensors
+
+# browser demo: the 8-bit ONNX model (~150 MB) is too big for GitHub; it is served by the HF Space
+models/web/onnx/
+
+# Office lock files
+~$*

@@ -1,0 +1,2 @@
+run,mode,lr,lora_r,optim,train_attacks,trainable_params,val_tpr@5%fpr,val_auroc,test_tpr@5%fpr,test_fpr_realised,test_auroc,test_tpr_no_attack,test_tpr_attacked,train_s,infer_texts_per_s
+lora_10k,lora,0.0003,16,adamw,all,3405314,0.867851565404923,0.9723629071826736,0.8851756640959726,0.046297648605228565,0.9775994064914248,0.9641489731987469,0.859383880868478,288,118.1

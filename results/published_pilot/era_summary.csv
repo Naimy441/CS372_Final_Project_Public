@@ -1,0 +1,5 @@
+detector,era,tpr@5%fpr,auroc
+rb_cgpt,2023 (RAID),0.331,0.729
+rb_cgpt,2026 (ours),0.123,0.528
+rb_gpt2,2023 (RAID),0.58,0.844
+rb_gpt2,2026 (ours),0.24,0.641

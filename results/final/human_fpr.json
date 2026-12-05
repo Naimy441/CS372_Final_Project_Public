@@ -1,0 +1,204 @@
+{
+  "threshold": 0.2928084433078766,
+  "n_threshold_humans": 567,
+  "length": [
+    {
+      "label": "human",
+      "first_words": 25,
+      "flagged_as_AI": 0.9066666666666666,
+      "median_score": 0.9886941611766815
+    },
+    {
+      "label": "human",
+      "first_words": 50,
+      "flagged_as_AI": 0.8033333333333333,
+      "median_score": 0.946232795715332
+    },
+    {
+      "label": "human",
+      "first_words": 75,
+      "flagged_as_AI": 0.6,
+      "median_score": 0.5702467858791351
+    },
+    {
+      "label": "human",
+      "first_words": 100,
+      "flagged_as_AI": 0.37333333333333335,
+      "median_score": 0.08874305710196495
+    },
+    {
+      "label": "human",
+      "first_words": 150,
+      "flagged_as_AI": 0.11666666666666667,
+      "median_score": 0.010725225321948528
+    },
+    {
+      "label": "human",
+      "first_words": "whole",
+      "flagged_as_AI": 0.04666666666666667,
+      "median_score": 0.004177034134045243
+    },
+    {
+      "label": "AI",
+      "first_words": 25,
+      "flagged_as_AI": 0.9833333333333333,
+      "median_score": 0.9999095797538757
+    },
+    {
+      "label": "AI",
+      "first_words": 50,
+      "flagged_as_AI": 0.99,
+      "median_score": 0.9999991059303284
+    },
+    {
+      "label": "AI",
+      "first_words": 75,
+      "flagged_as_AI": 0.99,
+      "median_score": 0.9999998211860657
+    },
+    {
+      "label": "AI",
+      "first_words": 100,
+      "flagged_as_AI": 0.99,
+      "median_score": 1.0
+    },
+    {
+      "label": "AI",
+      "first_words": 150,
+      "flagged_as_AI": 0.9833333333333333,
+      "median_score": 1.0
+    },
+    {
+      "label": "AI",
+      "first_words": "whole",
+      "flagged_as_AI": 0.9766666666666667,
+      "median_score": 1.0
+    }
+  ],
+  "corpora": [
+    {
+      "corpus": "emails (Enron, AESLC)",
+      "hub": "Yale-LILY/aeslc",
+      "n": 300,
+      "median_words": 77.0,
+      "flagged_as_AI": 0.6966666666666667,
+      "median_score": 0.8286047577857971,
+      "by_length": {
+        "15-50": {
+          "n": 89,
+          "flagged_as_AI": 0.9213483146067416
+        },
+        "50-100": {
+          "n": 104,
+          "flagged_as_AI": 0.7692307692307693
+        },
+        "100-200": {
+          "n": 72,
+          "flagged_as_AI": 0.4583333333333333
+        },
+        "200-": {
+          "n": 35,
+          "flagged_as_AI": 0.4
+        }
+      }
+    },
+    {
+      "corpus": "Yelp reviews",
+      "hub": "Yelp/yelp_review_full",
+      "n": 300,
+      "median_words": 106.5,
+      "flagged_as_AI": 0.4533333333333333,
+      "median_score": 0.2180648297071457,
+      "by_length": {
+        "15-50": {
+          "n": 58,
+          "flagged_as_AI": 0.8103448275862069
+        },
+        "50-100": {
+          "n": 81,
+          "flagged_as_AI": 0.6790123456790124
+        },
+        "100-200": {
+          "n": 85,
+          "flagged_as_AI": 0.12941176470588237
+        },
+        "200-": {
+          "n": 76,
+          "flagged_as_AI": 0.3026315789473684
+        }
+      }
+    },
+    {
+      "corpus": "WritingPrompts stories",
+      "hub": "euclaise/writingprompts",
+      "n": 300,
+      "median_words": 506.5,
+      "flagged_as_AI": 0.20666666666666667,
+      "median_score": 0.011474911589175463,
+      "by_length": {
+        "100-200": {
+          "n": 43,
+          "flagged_as_AI": 0.18604651162790697
+        },
+        "200-": {
+          "n": 257,
+          "flagged_as_AI": 0.21011673151750973
+        }
+      }
+    },
+    {
+      "corpus": "student essays (IvyPanda)",
+      "hub": "qwedsacf/ivypanda-essays",
+      "n": 300,
+      "median_words": 677.5,
+      "flagged_as_AI": 0.9866666666666667,
+      "median_score": 0.9966091215610504,
+      "by_length": {
+        "200-": {
+          "n": 298,
+          "flagged_as_AI": 0.9865771812080537
+        }
+      }
+    },
+    {
+      "corpus": "tweets",
+      "hub": "cardiffnlp/tweet_eval",
+      "n": 300,
+      "median_words": 21.0,
+      "flagged_as_AI": 0.89,
+      "median_score": 0.9510244131088257,
+      "by_length": {
+        "15-50": {
+          "n": 300,
+          "flagged_as_AI": 0.89
+        }
+      }
+    },
+    {
+      "corpus": "Reddit posts",
+      "hub": "sentence-transformers/reddit-title-body",
+      "n": 300,
+      "median_words": 73.0,
+      "flagged_as_AI": 0.5566666666666666,
+      "median_score": 0.44589634239673615,
+      "by_length": {
+        "15-50": {
+          "n": 94,
+          "flagged_as_AI": 0.7021276595744681
+        },
+        "50-100": {
+          "n": 90,
+          "flagged_as_AI": 0.6111111111111112
+        },
+        "100-200": {
+          "n": 57,
+          "flagged_as_AI": 0.3333333333333333
+        },
+        "200-": {
+          "n": 59,
+          "flagged_as_AI": 0.4576271186440678
+        }
+      }
+    }
+  ]
+}

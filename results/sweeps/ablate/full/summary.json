@@ -1,0 +1,17 @@
+{
+  "best_val_tpr@5%fpr": 0.9279411764705883,
+  "train_seconds": 523,
+  "steps": 625,
+  "inference": {
+    "val": {
+      "n": 19966,
+      "seconds": 141.4,
+      "texts_per_s": 141.2
+    },
+    "test": {
+      "n": 18517,
+      "seconds": 129.8,
+      "texts_per_s": 142.7
+    }
+  }
+}

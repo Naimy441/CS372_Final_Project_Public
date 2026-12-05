@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "candidate": "w8",
+      "file": "model_int8.onnx",
+      "size_mb": 280,
+      "val_agreement": 0.998,
+      "val_mean_abs_diff": 0.002145736045900871,
+      "gen2026_agreement": 0.9916666666666667,
+      "gen2026_tpr_pytorch": 0.73,
+      "gen2026_tpr_candidate": 0.725,
+      "texts_per_s": 1.7
+    },
+    {
+      "candidate": "w4",
+      "file": "model_q4.onnx",
+      "size_mb": 225,
+      "val_agreement": 0.98,
+      "val_mean_abs_diff": 0.026790371299094982,
+      "gen2026_agreement": 0.925,
+      "gen2026_tpr_pytorch": 0.73,
+      "gen2026_tpr_candidate": 0.685,
+      "texts_per_s": 1.8
+    },
+    {
+      "candidate": "q8_dynamic",
+      "file": "model_quantized.onnx",
+      "size_mb": 151,
+      "val_agreement": 0.654,
+      "val_mean_abs_diff": 0.4227847589714712,
+      "gen2026_agreement": 0.31333333333333335,
+      "gen2026_tpr_pytorch": 0.73,
+      "gen2026_tpr_candidate": 0.05333333333333334,
+      "texts_per_s": 2.4
+    }
+  ],
+  "choice": {
+    "candidate": "w8",
+    "file": "model_int8.onnx",
+    "dtype": "int8"
+  }
+}

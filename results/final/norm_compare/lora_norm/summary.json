@@ -1,0 +1,42 @@
+{
+  "best_val_tpr@5%fpr": 0.8406862745098039,
+  "train_seconds": 568,
+  "steps": 625,
+  "inference": {
+    "val": {
+      "n": 19966,
+      "seconds": 184.4,
+      "texts_per_s": 108.3
+    },
+    "test": {
+      "n": 18517,
+      "seconds": 171.0,
+      "texts_per_s": 108.3
+    },
+    "gen2026": {
+      "n": 3466,
+      "seconds": 32.7,
+      "texts_per_s": 106.1
+    },
+    "gen2026_attacked": {
+      "n": 27728,
+      "seconds": 261.9,
+      "texts_per_s": 105.9
+    },
+    "test__raw": {
+      "n": 18517,
+      "seconds": 169.1,
+      "texts_per_s": 109.5
+    },
+    "gen2026__raw": {
+      "n": 3466,
+      "seconds": 31.8,
+      "texts_per_s": 108.9
+    },
+    "gen2026_attacked__raw": {
+      "n": 27728,
+      "seconds": 260.6,
+      "texts_per_s": 106.4
+    }
+  }
+}

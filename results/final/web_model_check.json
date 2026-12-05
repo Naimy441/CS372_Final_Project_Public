@@ -1,0 +1,51 @@
+{
+  "model": {
+    "candidate": "w8",
+    "file": "model_int8.onnx",
+    "dtype": "int8"
+  },
+  "thresholds": {
+    "pytorch": 0.5750660300254822,
+    "web": 0.5694552659988403
+  },
+  "sets": [
+    {
+      "set": "val",
+      "n": 9519,
+      "decision_agreement": 0.9988444164302973,
+      "mean_abs_prob_diff": 0.00221573584504376,
+      "spearman": 0.9998962044640873,
+      "tpr_pytorch": 0.9383333333333334,
+      "tpr_web": 0.9386666666666666,
+      "fpr_pytorch": 0.049854272127626935,
+      "fpr_web": 0.049854272127626935
+    },
+    {
+      "set": "raid_test_clean",
+      "n": 3000,
+      "decision_agreement": 0.9983333333333333,
+      "mean_abs_prob_diff": 0.0013618951337800596,
+      "spearman": 0.9992117557466907,
+      "tpr_pytorch": 0.9691025012260912,
+      "tpr_web": 0.967631191760667,
+      "fpr_pytorch": 0.02809573361082206,
+      "fpr_web": 0.026014568158168574
+    },
+    {
+      "set": "gen2026",
+      "n": 3466,
+      "decision_agreement": 0.9945181765724178,
+      "mean_abs_prob_diff": 0.004241296154733001,
+      "spearman": 0.9997826371678523,
+      "tpr_pytorch": 0.727062896710906,
+      "tpr_web": 0.724466243508367,
+      "fpr_pytorch": null,
+      "fpr_web": null
+    }
+  ],
+  "onnx_fp32_vs_pytorch_mean_abs_diff": 5.741420985856393e-05,
+  "size_mb": {
+    "model.onnx": 599,
+    "model_int8.onnx": 280
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "threshold": 0.5694552659988403,
+  "target_fpr": 0.05,
+  "dtype": "int8",
+  "model": "onnx/model_int8.onnx",
+  "source": "browser-model scores of RAID validation human texts",
+  "n_val_human": 6519,
+  "window_words": 100,
+  "window_threshold": 0.9294,
+  "min_words": 100,
+  "window_source": "src/app/window_calibration.py (results/kaggle/windows): 5% of 100-word windows of RAID validation human texts flagged; full-precision model",
+  "short_text_flag_rate": {
+    "about 45 words": 0.81,
+    "about 70 words": 0.64,
+    "about 110 words": 0.23
+  }
+}

@@ -1,0 +1,5 @@
+split,texts,AI share,clean texts,clean human
+train,120000,0.5,10071,5029
+val,20000,0.673,1657,573
+test,20000,0.675,1696,572
+test (final eval file),18517,0.63,4242,1369

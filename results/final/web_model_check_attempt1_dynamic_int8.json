@@ -1,0 +1,47 @@
+{
+  "thresholds": {
+    "pytorch": 0.5750660300254822,
+    "int8": 0.9361729025840759
+  },
+  "sets": [
+    {
+      "set": "val",
+      "n": 19966,
+      "decision_agreement": 0.8896624261244115,
+      "mean_abs_prob_diff": 0.10122969859440456,
+      "spearman": 0.9118295429722825,
+      "tpr_pytorch": 0.9408790064698446,
+      "tpr_int8": 0.8215215289655685,
+      "fpr_pytorch": 0.049854272127626935,
+      "fpr_int8": 0.049854272127626935
+    },
+    {
+      "set": "raid_test_clean",
+      "n": 3000,
+      "decision_agreement": 0.936,
+      "mean_abs_prob_diff": 0.08486256779752904,
+      "spearman": 0.8943434176695942,
+      "tpr_pytorch": 0.9691025012260912,
+      "tpr_int8": 0.9038744482589505,
+      "fpr_pytorch": 0.02809573361082206,
+      "fpr_int8": 0.043704474505723206
+    },
+    {
+      "set": "gen2026",
+      "n": 3466,
+      "decision_agreement": 0.7885170225043278,
+      "mean_abs_prob_diff": 0.14408866049725463,
+      "spearman": 0.8830501875646629,
+      "tpr_pytorch": 0.727062896710906,
+      "tpr_int8": 0.5525100980957877,
+      "fpr_pytorch": null,
+      "fpr_int8": null
+    }
+  ],
+  "onnx_fp32_vs_pytorch_mean_abs_diff": 5.741420985856393e-05,
+  "onnx_fp32_vs_int8_mean_abs_diff": 0.08007613618415785,
+  "size_mb": {
+    "model_quantized.onnx": 151,
+    "model.onnx": 599
+  }
+}

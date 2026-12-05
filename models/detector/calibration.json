@@ -1,0 +1,7 @@
+{
+  "threshold": 0.5750660300254822,
+  "target_fpr": 0.05,
+  "source": "main_r16/scores_val.parquet",
+  "n_val_human": 6519,
+  "val_tpr_at_threshold": 0.9408790064698446
+}

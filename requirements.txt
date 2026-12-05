@@ -1,0 +1,43 @@
+# Local (laptop) environment: data prep, generation, evaluation, analysis, demo app.
+# GPU training / zero-shot scoring run on Kaggle (src/kaggle/kjob.py) or Colab
+# (src/colab/*.sh); those machines install transformers / peft / accelerate themselves.
+# Versions tested: Python 3.13, torch 2.15, transformers 5.25.1, peft 0.22, gradio 6.33.
+pandas>=2.2
+pyarrow>=15
+numpy>=1.26
+requests>=2.31
+tqdm>=4.66
+python-dotenv>=1.0
+regex>=2024.0
+nltk>=3.9
+scikit-learn>=1.4
+matplotlib>=3.8
+
+# models
+torch>=2.4
+transformers>=4.48     # ModernBERT support
+peft>=0.13
+accelerate>=1.0
+safetensors>=0.4
+huggingface_hub>=0.24
+
+# demo apps: local Gradio app; deploy script for the in-browser Space
+# (the ONNX export runs on Kaggle and installs onnx / onnxruntime itself)
+gradio>=5.0
+
+# data generation + GPU job tooling
+openai>=2.0
+google-colab-cli>=0.8
+kaggle>=1.7
+six                    # needed by the kaggle CLI
+
+# optional, only for scripts that normally run on Kaggle (ONNX export and checks,
+# false-alarm corpora): onnx onnxscript onnxruntime datasets scipy
+
+# notebooks (built and executed by notebooks/build_notebooks.py)
+jupyter
+nbformat
+nbclient
+nbconvert
+ipykernel
+
