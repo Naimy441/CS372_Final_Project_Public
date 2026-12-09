@@ -54,8 +54,8 @@ comparisons), `03_error_analysis` (failure cases, attacks, domains, length).
 
 ## Video Links
 
-- **Project demo (3–5 min):** _link added after recording_ — [`videos/`](videos/)
-- **Technical walkthrough (5–10 min):** _link added after recording_ — [`videos/`](videos/)
+Videos are not part of this submission. The slide decks and scripts I
+prepared for them are in [`docs/videos/`](docs/videos/).
 
 ## Evaluation
 
